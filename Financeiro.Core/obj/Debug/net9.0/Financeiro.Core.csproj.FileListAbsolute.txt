@@ -1,0 +1,12 @@
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/bin/Debug/net9.0/Financeiro.Core.deps.json
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/bin/Debug/net9.0/Financeiro.Core.dll
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/bin/Debug/net9.0/Financeiro.Core.pdb
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.AssemblyInfoInputs.cache
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.AssemblyInfo.cs
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.csproj.CoreCompileInputs.cache
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.sourcelink.json
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.dll
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/refint/Financeiro.Core.dll
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/Financeiro.Core.pdb
+/Users/leonardotomaz/Documents/ControleFinanceiroEmpresarial/Financeiro.Core/obj/Debug/net9.0/ref/Financeiro.Core.dll
